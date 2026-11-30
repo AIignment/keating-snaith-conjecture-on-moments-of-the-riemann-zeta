@@ -7,8 +7,8 @@ category: "Number theory & arithmetic geometry"
 discipline: "Mathematics"
 status: "live"
 url: "https://agi.alignment.id/p/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/keating-snaith-conjecture-on-moments-of-the-riemann-zeta"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/formal
@@ -25,7 +25,7 @@ For every fixed real k>0, let I_k(T)=integral_0^T |zeta(1/2+it)|^(2k) dt. Prove 
 
 ## Steps
 
-- [[programs/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/pm-161-formalize|Formalize Keating-Snaith Conjecture on Moments of the Riemann Zeta Function in Lean 4]] `leased` · w20
+- [[programs/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/pm-161-formalize|Formalize Keating-Snaith Conjecture on Moments of the Riemann Zeta Function in Lean 4]] `open` · w20
 - [[programs/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/pm-161-frontier|Map barriers, subcases & attack frontier for Keating-Snaith Conjecture on Moments of the Riemann Zeta Function]] `open` · w30
 
 <!-- agihome:end -->

@@ -4,7 +4,7 @@ type: step
 program: "keating-snaith-conjecture-on-moments-of-the-riemann-zeta"
 title: "Formalize Keating-Snaith Conjecture on Moments of the Riemann Zeta Function in Lean 4"
 kind: "think"
-status: "leased"
+status: "open"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/keating-snaith-conjecture-on-moments-of-the-rie
 tags:
   - agihome/step
   - agihome/program/keating-snaith-conjecture-on-moments-of-the-riemann-zeta
-  - agihome/status/leased
+  - agihome/status/open
 ---
 
 # Formalize Keating-Snaith Conjecture on Moments of the Riemann Zeta Function in Lean 4
 
-Program: [[programs/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/index|Keating-Snaith Conjecture on Moments of the Riemann Zeta Function]] · Status: `leased` · Kind: `think` · Weight: 20
+Program: [[programs/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/index|Keating-Snaith Conjecture on Moments of the Riemann Zeta Function]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 

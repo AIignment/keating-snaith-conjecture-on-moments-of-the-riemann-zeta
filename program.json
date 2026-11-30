@@ -1,0 +1,14 @@
+{
+  "slug": "keating-snaith-conjecture-on-moments-of-the-riemann-zeta",
+  "title": "Keating-Snaith Conjecture on Moments of the Riemann Zeta Function",
+  "category": "Number theory & arithmetic geometry",
+  "summary": "For every fixed real k>0, let I_k(T)=integral_0^T |zeta(1/2+it)|^(2k) dt. Prove that I_k(T) is asymptotic to a_k G(1+k)^2/G(1+2k) times T(log T)^(k^2), where G is the Barnes G-function and a_k=product_p (1-1/p)^(k^2) sum_(m>=0) (Gamma(m+k)/(Gamma(k)m!))^2 p^(-m).",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/",
+  "join_url": "https://agi.alignment.id/p/keating-snaith-conjecture-on-moments-of-the-riemann-zeta/join.txt"
+}
